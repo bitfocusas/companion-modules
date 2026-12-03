@@ -702,7 +702,7 @@
     "companion-module-sony-ptz": "github:bitfocus/companion-module-sony-ptz#v1.3.0",
     "companion-module-sony-serialtally": "github:bitfocus/companion-module-sony-serialtally#v1.4.0",
     "companion-module-sony-srg-a12": "github:bitfocus/companion-module-sony-srg-a12#v1.0.0",
-    "companion-module-sony-visca": "github:bitfocus/companion-module-sony-visca#v2.12.1",
+    "companion-module-sony-visca": "github:bitfocus/companion-module-sony-visca#v2.13.0",
     "companion-module-soundcraft-ui": "github:bitfocus/companion-module-soundcraft-ui#v4.1.0",
     "companion-module-sounddevices-pixnet": "github:bitfocus/companion-module-sounddevices-pixnet#v2.0.1",
     "companion-module-soundtrack-remote": "github:bitfocus/companion-module-soundtrack-remote#v2.1.0",
