@@ -173,7 +173,7 @@
     "companion-module-camstreamer-camstreamer": "github:bitfocus/companion-module-camstreamer-camstreamer#v1.0.1",
     "companion-module-canon-ptz": "github:bitfocus/companion-module-canon-ptz#v2.10.0",
     "companion-module-canon-xf": "github:bitfocus/companion-module-canon-xf#v2.1.1",
-    "companion-module-captionkit-api": "github:bitfocus/companion-module-captionkit-api#v1.2.0",
+    "companion-module-captionkit-api": "github:bitfocus/companion-module-captionkit-api#v1.3.0",
     "companion-module-casparcg-server": "github:bitfocus/companion-module-casparcg-server#v2.1.2",
     "companion-module-castr-api": "github:bitfocus/companion-module-castr-api#v1.0.0",
     "companion-module-cedar-dns8d": "github:bitfocus/companion-module-cedar-dns8d#v2.0.1",
