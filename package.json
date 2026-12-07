@@ -347,7 +347,7 @@
     "companion-module-generic-wakeonlan": "github:bitfocus/companion-module-generic-wakeonlan#v1.0.4",
     "companion-module-generic-websocket": "github:bitfocus/companion-module-generic-websocket#v2.3.1",
     "companion-module-generic-webtable": "github:bitfocus/companion-module-generic-webtable#v1.0.4",
-    "companion-module-getontime-ontime": "github:bitfocus/companion-module-getontime-ontime#v5.4.1",
+    "companion-module-getontime-ontime": "github:bitfocus/companion-module-getontime-ontime#v5.5.0",
     "companion-module-glensound-divine": "github:bitfocus/companion-module-glensound-divine#v2.0.0",
     "companion-module-glensound-gtmmobile": "github:bitfocus/companion-module-glensound-gtmmobile#v1.0.3",
     "companion-module-glensound-minferno": "github:bitfocus/companion-module-glensound-minferno#v1.0.2",
