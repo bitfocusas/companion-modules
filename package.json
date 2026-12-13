@@ -722,7 +722,7 @@
     "companion-module-streamlabs-desktop": "github:bitfocus/companion-module-streamlabs-desktop#v1.1.0",
     "companion-module-streamlingo-streamlingo": "github:bitfocus/companion-module-streamlingo-streamlingo#v1.0.1",
     "companion-module-studiocoast-vmix": "github:bitfocus/companion-module-studiocoast-vmix#v5.1.0",
-    "companion-module-studiotech-dante": "github:bitfocus/companion-module-studiotech-dante#v0.7.7",
+    "companion-module-studiotech-dante": "github:bitfocus/companion-module-studiotech-dante#v0.7.10",
     "companion-module-stype-realline": "github:bitfocus/companion-module-stype-realline#v2.0.0",
     "companion-module-symetrix-dsp": "github:bitfocus/companion-module-symetrix-dsp#v2.0.1",
     "companion-module-synaccess-netbooter-bseries": "github:bitfocus/companion-module-synaccess-netbooter-bseries#v1.0.2",
