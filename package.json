@@ -321,7 +321,7 @@
     "companion-module-generic-filereader": "github:bitfocus/companion-module-generic-filereader#v2.2.0",
     "companion-module-generic-http": "github:bitfocus/companion-module-generic-http#v2.1.6",
     "companion-module-generic-ical": "github:bitfocus/companion-module-generic-ical#v1.0.4",
-    "companion-module-generic-midi": "github:bitfocus/companion-module-generic-midi#v2.2.1",
+    "companion-module-generic-midi": "github:bitfocus/companion-module-generic-midi#v2.2.2",
     "companion-module-generic-modbus": "github:bitfocus/companion-module-generic-modbus#v0.4.1",
     "companion-module-generic-mqtt": "github:bitfocus/companion-module-generic-mqtt#v2.0.4",
     "companion-module-generic-mysql": "github:bitfocus/companion-module-generic-mysql#v1.0.2",
