@@ -493,7 +493,7 @@
     "companion-module-middleman-scte104proxy": "github:bitfocus/companion-module-middleman-scte104proxy#v1.0.2",
     "companion-module-middlethings-middlecontrol": "github:bitfocus/companion-module-middlethings-middlecontrol#v4.0.2",
     "companion-module-miniontoby-midi-multicammixer": "github:bitfocus/companion-module-miniontoby-midi-multicammixer#v1.0.11",
-    "companion-module-mixtech-theatremix": "github:bitfocus/companion-module-mixtech-theatremix#v2.1.2",
+    "companion-module-mixtech-theatremix": "github:bitfocus/companion-module-mixtech-theatremix#v2.2.0",
     "companion-module-modelighting-edin": "github:bitfocus/companion-module-modelighting-edin#v1.0.0",
     "companion-module-modulopi-moduloplayer": "github:bitfocus/companion-module-modulopi-moduloplayer#v4.1.2",
     "companion-module-monnit-sensors": "github:bitfocus/companion-module-monnit-sensors#v2.0.3",
