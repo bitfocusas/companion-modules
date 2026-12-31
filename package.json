@@ -796,6 +796,7 @@
     "companion-module-twitch-api": "github:bitfocus/companion-module-twitch-api#v4.1.1",
     "companion-module-twoloox-pandorasbox": "github:bitfocus/companion-module-twoloox-pandorasbox#v3.1.7",
     "companion-module-ubiquiti-unifi": "github:bitfocus/companion-module-ubiquiti-unifi#v1.0.4",
+    "companion-module-ulanzi-pixelclock": "github:bitfocus/companion-module-ulanzi-pixelclock#v1.0.0",
     "companion-module-uniliga-cg": "github:bitfocus/companion-module-uniliga-cg#v1.3.1",
     "companion-module-utahscientific-bpspanel": "github:bitfocus/companion-module-utahscientific-bpspanel#v3.0.0",
     "companion-module-utopianacademy-deckboy": "github:bitfocus/companion-module-utopianacademy-deckboy#v1.0.9",
